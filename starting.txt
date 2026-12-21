@@ -1,0 +1,17 @@
+It is a in-memory DB. Redis state -> Ram hence very fast.
+Redis is never a replacement of a dataBase but rather just a fast drawer.
+If DataBase is our bottle neck then we use Redis.
+Redis is a cache layer.
+Cache hit -> give the info out of redis vs Cache Miss -> Go to DB
+We can also store session data of a user.
+OTP, rate limiting is also done by redis
+
+data is stored in a key, value pair in redis.
+
+ALSO THIS IS NOT A SOLUTION FOR EVERY PROBLEM
+
+when to use then?
+    1. Reduce Read pressure.
+    2. We need to store temp data which expires rapidly.
+    3. Shared counter.
+    4. Background jobs.
