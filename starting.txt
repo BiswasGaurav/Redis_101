@@ -15,3 +15,7 @@ when to use then?
     2. We need to store temp data which expires rapidly.
     3. Shared counter.
     4. Background jobs.
+There are two commands to set a value in redis
+set -> set a single value // we delete and then replace the value
+hset -> store object // we can update the values here
+hgetall -> like getting entire object
