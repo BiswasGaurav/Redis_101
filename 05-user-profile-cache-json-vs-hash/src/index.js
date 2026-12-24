@@ -20,7 +20,7 @@ app.post("/user/:id/hash", async (req, res) => {
     await redis.hset(`user:${req.params.id}:hash`, req.body)
     res.json({savedAs: "hash"})
 })
-
+ 
 app.get("/user/:id/hash", async (req, res) => {
     const raw = await redis.hgetall(`user:${req.params.id}:hash`)
     res.json({data: raw})
