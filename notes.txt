@@ -19,3 +19,8 @@ There are two commands to set a value in redis
 set -> set a single value // we delete and then replace the value
 hset -> store object // we can update the values here
 hgetall -> like getting entire object
+
+The problems of using redis as a queue has several problems:
+    1. Job loss
+    2. No retry system
+    3. No parallel workers
